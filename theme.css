@@ -3512,8 +3512,7 @@ body:not(.is-android:not(.adaptive-mode-off)) .setting-item[data-id=material-col
     --callout-color: var(--color-accent);
   }
   body:is(.mod-macos, .adaptive-mode-off) .callout:not([data-callout=note-toolbar]) {
-    box-shadow: 0 0 0 0.5pt hsl(from var(--callout-color) h s l/var(--callout-border-opacity)), var(--raised-shadow);
-    background: var(--raised-background);
+    box-shadow: 0 0 0 0.5pt hsl(from var(--callout-color) h s l/var(--callout-border-opacity));
     background-color: hsl(from var(--callout-color) h s l/0.15);
     border: none;
   }
